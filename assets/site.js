@@ -62,6 +62,13 @@
       a.classList.toggle('on', a.getAttribute('href') === '#' + id);
     });
   }
+  function clearActive() {
+    links.forEach(function (a) { a.classList.remove('on'); });
+  }
+  window.addEventListener('scroll', function () {
+    if ((window.pageYOffset || 0) < 140) clearActive();
+  }, { passive: true });
+
   if ('IntersectionObserver' in window && targets.length) {
     var spy = new IntersectionObserver(function (entries) {
       var best = null;
