@@ -434,9 +434,14 @@ dl.rows dd .sub{display:block;font-size:12.5px;color:var(--muted);font-weight:50
   .prog > summary .sum{display:none}
   .card{padding:18px 16px}
   .card h3{font-size:16.5px}
-  .awards{margin-top:18px;gap:8px}
-  .award{padding:16px 14px}
-  .award h3{font-size:15.5px}
+  .awards{margin-top:18px;gap:8px;grid-template-columns:1fr 1fr;align-items:start}
+  .awards.two{grid-template-columns:1fr 1fr}
+  .award{padding:14px 12px}
+  .award .ay{font-size:10px;letter-spacing:.05em;line-height:1.45}
+  .award h3{font-size:14.5px;line-height:1.32;margin-top:3px}
+  .award .acount{font-size:12.5px;margin-top:5px}
+  .award:last-child:nth-child(odd){grid-column:1/-1}
+  .award .who li{font-size:12px;gap:6px}
   .notice-grid{margin-top:18px;gap:10px}
   .kv li{font-size:13.2px}
   .kv li b{min-width:60px;font-size:12px}
