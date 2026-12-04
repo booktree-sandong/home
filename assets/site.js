@@ -1,6 +1,8 @@
 (function () {
   'use strict';
 
+  document.documentElement.classList.add('js');
+
   var body = document.body;
   var SMS_NUMBER = body.getAttribute('data-sms') || '+821020690885';
   var BRANCH = body.getAttribute('data-branch') || '책나무';
